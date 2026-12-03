@@ -1,1 +1,1167 @@
 
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Monarca Window Cleaning — Residential & Commercial Window Cleaning in Dothan, AL</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            50: '#fef2f2',
+                            100: '#fee2e2',
+                            200: '#fecaca',
+                            400: '#f87171',
+                            500: '#ef4444',
+                            600: '#dc2626',
+                            700: '#b91c1c',
+                            800: '#991b1b',
+                            900: '#7f1d1d',
+                        },
+                        gold: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            200: '#fef08a',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-amber-50/30 text-neutral-900 font-sans antialiased selection:bg-crimson-600 selection:text-white">
+
+    <!-- =====================================================================
+         STICKY NAVIGATION BAR
+         Crisp warm-white/gold backdrop with monarch butterfly brand emblem & CTAs
+    ====================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gold-200 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Brand Logo with Subtle Monarch Butterfly SVG -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-crimson-600 to-crimson-800 text-white flex items-center justify-center shadow-sm group-hover:from-gold-400 group-hover:to-gold-500 transition-all duration-300 relative overflow-hidden">
+                        <!-- Custom Monarch Butterfly Emblem -->
+                        <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Upper Wings -->
+                            <path d="M15.2 14.5C12.5 8.5 5.5 5.5 3.5 8.2C1.8 10.5 4.2 15.8 10.5 16.5C12.5 16.7 14.2 15.8 15.2 14.5Z" fill="#FACC15" stroke="#171717" stroke-width="1.2"/>
+                            <path d="M16.8 14.5C19.5 8.5 26.5 5.5 28.5 8.2C30.2 10.5 27.8 15.8 21.5 16.5C19.5 16.7 17.8 15.8 16.8 14.5Z" fill="#FACC15" stroke="#171717" stroke-width="1.2"/>
+                            <!-- Lower Wings -->
+                            <path d="M14.8 16.8C11.2 16.8 6.5 19.2 7.5 22.5C8.3 25.1 12.6 24.5 14.8 20.5C15.2 19.5 15.2 18.0 14.8 16.8Z" fill="#DC2626" stroke="white" stroke-width="1.2"/>
+                            <path d="M17.2 16.8C20.8 16.8 25.5 19.2 24.5 22.5C23.7 25.1 19.4 24.5 17.2 20.5C16.8 19.5 16.8 18.0 17.2 16.8Z" fill="#DC2626" stroke="white" stroke-width="1.2"/>
+                            <!-- Body & Antennae -->
+                            <line x1="16" y1="10" x2="16" y2="23.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M15.5 10.5C14.8 8.5 13.5 7.5 12.5 7.2" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M16.5 10.5C17.2 8.5 18.5 7.5 19.5 7.2" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-extrabold tracking-tight text-neutral-900 leading-none">
+                            LA MONARCA
+                        </span>
+                        <span class="block text-[11px] font-bold tracking-widest text-crimson-600 uppercase mt-1">
+                            Window Cleaning
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-semibold text-neutral-700 hover:text-crimson-600 transition-colors">Services</a>
+                    <a href="#why-us" class="text-sm font-semibold text-neutral-700 hover:text-crimson-600 transition-colors">Why Us</a>
+                    <a href="#estimator" class="text-sm font-semibold text-neutral-700 hover:text-crimson-600 transition-colors">Pricing &amp; Packages</a>
+                    <a href="#service-area" class="text-sm font-semibold text-neutral-700 hover:text-crimson-600 transition-colors">Service Area</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="tel:+13343502987" class="text-sm font-bold text-neutral-900 hover:text-crimson-600 transition-colors hidden lg:inline-flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-crimson-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        (334) 350-2987
+                    </a>
+                    <a href="#estimator" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-white bg-crimson-600 rounded-xl hover:bg-crimson-700 shadow-sm hover:shadow transition-all duration-200">
+                        Get a Free Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-3 rounded-xl text-neutral-700 hover:text-crimson-700 hover:bg-gold-100 focus:outline-none transition-colors">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gold-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-neutral-800 hover:bg-gold-100 hover:text-crimson-700">Services</a>
+            <a href="#why-us" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-neutral-800 hover:bg-gold-100 hover:text-crimson-700">Why Us</a>
+            <a href="#estimator" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-neutral-800 hover:bg-gold-100 hover:text-crimson-700">Pricing &amp; Packages</a>
+            <a href="#service-area" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-neutral-800 hover:bg-gold-100 hover:text-crimson-700">Service Area</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tel:+13343502987" class="block w-full text-center px-5 py-3 rounded-xl text-base font-bold text-neutral-900 bg-gold-300 border border-gold-400">
+                    Call (334) 350-2987
+                </a>
+                <a href="#estimator" class="mobile-nav-link block w-full text-center px-5 py-3.5 rounded-xl text-base font-bold text-white bg-crimson-600 hover:bg-crimson-700 shadow-sm">
+                    Get a Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================================
+             HERO SECTION
+             Bold golden-yellow & warm-white aesthetic with crimson-red action buttons
+        ====================================================================== -->
+        <section class="relative overflow-hidden bg-gradient-to-b from-gold-100/80 via-amber-50/40 to-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+            <!-- Subtle Decorative Gold & Crimson Background Accents -->
+            <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 bg-gold-300/40 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-80 h-80 bg-crimson-200/35 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                    
+                    <!-- Left Column: Copy & Primary CTAs -->
+                    <div class="lg:col-span-6 space-y-7 text-center lg:text-left">
+                        <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white border border-gold-300 shadow-xs text-neutral-900 text-xs font-bold tracking-wide uppercase">
+                            <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+                            Military Veteran Wife Owned • Serving Dothan &amp; Wiregrass
+                        </div>
+                        
+                        <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-neutral-950 tracking-tight leading-[1.12]">
+                            Crystal-Clear Views, <span class="text-crimson-600">Streak-Free</span> <span class="underline decoration-gold-400 decoration-4 underline-offset-4">Guarantee.</span>
+                        </h1>
+                        
+                        <p class="text-lg sm:text-xl text-neutral-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Proudly owned and operated by a <strong>Military Veteran Wife</strong> serving Dothan, Alabama and surrounding Wiregrass communities. Every service includes her personal <strong>Field Day Inspection at zero cost</strong> to ensure military-grade cleanliness on every pane, frame, and sill.
+                        </p>
+                        
+                        <!-- Dual Action Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-1">
+                            <a href="#estimator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-bold text-white bg-crimson-600 rounded-2xl hover:bg-crimson-700 shadow-md hover:shadow-lg transition-all duration-200">
+                                Get a Free Estimate
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                            <a href="tel:+13343502987" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 text-base font-bold text-neutral-950 bg-gold-400 border-2 border-gold-500 rounded-2xl hover:bg-gold-300 hover:border-gold-400 shadow-sm transition-all duration-200">
+                                <svg class="w-5 h-5 text-crimson-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                                Call Now: (334) 350-2987
+                            </a>
+                        </div>
+
+                        <!-- Local Trust Metrics (Wiregrass Rating Removed; Veteran Wife Ownership & Free Field Day Inspection Added) -->
+                        <div class="pt-6 border-t border-gold-200 grid grid-cols-3 gap-4 max-w-xl mx-auto lg:mx-0">
+                            <div>
+                                <p class="text-xl sm:text-2xl font-extrabold text-neutral-950">100%</p>
+                                <p class="text-xs sm:text-sm text-neutral-600 font-medium">Streak-Free Promise</p>
+                            </div>
+                            <div>
+                                <p class="text-xl sm:text-2xl font-extrabold text-crimson-600">Veteran Wife</p>
+                                <p class="text-xs sm:text-sm text-neutral-600 font-medium">Owned &amp; Operated</p>
+                            </div>
+                            <div>
+                                <p class="text-xl sm:text-2xl font-extrabold text-neutral-950">$0 Free</p>
+                                <p class="text-xs sm:text-sm text-neutral-600 font-medium">Field Day Inspection</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Visual Showcase Card (Clean Sunlit Window & Brand Guarantee, No Vacuum) -->
+                    <div class="lg:col-span-6 relative">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gradient-to-br from-gold-100 via-amber-50 to-crimson-50 p-6 sm:p-8">
+                            <!-- Clean Architectural Window Illustration -->
+                            <div class="rounded-2xl bg-gradient-to-b from-sky-100 via-amber-50/70 to-white border-4 border-white shadow-inner p-6 sm:p-8 relative overflow-hidden">
+                                <!-- Warm Sunbeams -->
+                                <div class="absolute -top-10 -right-10 w-44 h-44 bg-gold-300/60 rounded-full blur-2xl pointer-events-none"></div>
+                                <div class="grid grid-cols-2 gap-3 sm:gap-4 relative z-10">
+                                    <div class="h-28 sm:h-32 rounded-xl bg-white/85 backdrop-blur-xs border border-gold-200 p-4 flex flex-col justify-between shadow-xs">
+                                        <span class="w-8 h-8 rounded-lg bg-gold-300 text-crimson-700 flex items-center justify-center font-extrabold text-sm">01</span>
+                                        <div>
+                                            <p class="text-sm font-extrabold text-neutral-950">Hand-Squeegee Finish</p>
+                                            <p class="text-xs text-neutral-600">Zero drips or edge residue</p>
+                                        </div>
+                                    </div>
+                                    <div class="h-28 sm:h-32 rounded-xl bg-white/85 backdrop-blur-xs border border-gold-200 p-4 flex flex-col justify-between shadow-xs">
+                                        <span class="w-8 h-8 rounded-lg bg-crimson-600 text-gold-300 flex items-center justify-center font-extrabold text-sm">02</span>
+                                        <div>
+                                            <p class="text-sm font-extrabold text-neutral-950">Sills, Tracks &amp; Screens</p>
+                                            <p class="text-xs text-neutral-600">Detailed &amp; wiped clean</p>
+                                        </div>
+                                    </div>
+                                    <div class="h-28 sm:h-32 rounded-xl bg-white/85 backdrop-blur-xs border border-gold-200 p-4 flex flex-col justify-between shadow-xs">
+                                        <span class="w-8 h-8 rounded-lg bg-crimson-600 text-gold-300 flex items-center justify-center font-extrabold text-sm">03</span>
+                                        <div>
+                                            <p class="text-sm font-extrabold text-neutral-950">Eco-Safe Formulas</p>
+                                            <p class="text-xs text-neutral-600">Safe for kids, pets &amp; plants</p>
+                                        </div>
+                                    </div>
+                                    <div class="h-28 sm:h-32 rounded-xl bg-white/85 backdrop-blur-xs border border-gold-200 p-4 flex flex-col justify-between shadow-xs">
+                                        <span class="w-8 h-8 rounded-lg bg-gold-300 text-crimson-700 flex items-center justify-center font-extrabold text-sm">04</span>
+                                        <div>
+                                            <p class="text-sm font-extrabold text-neutral-950">Free Field Day Check</p>
+                                            <p class="text-xs text-neutral-600">Owner inspected at $0 cost</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Guarantee Banner Card -->
+                            <div class="mt-5 bg-white p-4 sm:p-5 rounded-2xl shadow-md border border-gold-300">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-11 h-11 rounded-xl bg-gold-300 text-crimson-700 border border-gold-400 flex items-center justify-center shrink-0">
+                                        <!-- Sparkle / Star SVG -->
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-neutral-950">Free Field Day Inspection Included</p>
+                                        <p class="text-xs text-neutral-700 mt-0.5 leading-relaxed">Our Military Veteran Wife owner personally performs a thorough Field Day inspection at zero cost on every job—if you spot a streak within 48 hours, we make it right free of charge.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SERVICES SECTION
+             4 tailored service cards with direct quote pre-selection
+        ====================================================================== -->
+        <section id="services" class="py-20 bg-white border-y border-gold-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest text-crimson-600">
+                        Our Services
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 tracking-tight">
+                        Complete Exterior &amp; Interior Glass Care
+                    </h2>
+                    <p class="text-base sm:text-lg text-neutral-600">
+                        Whether you're preparing your home for spring sunshine or keeping your Dothan storefront inviting year-round, we deliver meticulous results.
+                    </p>
+                </div>
+
+                <!-- 4-Card Services Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Card 1: Residential Window Cleaning -->
+                    <div class="bg-amber-50/40 rounded-3xl p-7 border border-gold-200 hover:bg-white hover:shadow-xl hover:border-crimson-400 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-300 text-crimson-700 group-hover:bg-crimson-600 group-hover:text-gold-300 flex items-center justify-center mb-6 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Residential Window Cleaning</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+                                Thorough interior &amp; exterior pane washing for 1- to 3-story homes. Includes sill wipe-downs, storm windows, French panes, and skylights.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gold-200/80 flex items-center justify-between">
+                            <span class="text-xs font-bold text-neutral-900 bg-gold-200 px-2.5 py-1 rounded-lg">Interior &amp; Exterior</span>
+                            <a href="#estimator" data-prop="residential" class="quick-fill-btn text-sm font-bold text-crimson-600 hover:text-crimson-700 inline-flex items-center gap-1">
+                                Price It <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Commercial Storefront & Office Cleaning -->
+                    <div class="bg-amber-50/40 rounded-3xl p-7 border border-gold-200 hover:bg-white hover:shadow-xl hover:border-crimson-400 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-300 text-crimson-700 group-hover:bg-crimson-600 group-hover:text-gold-300 flex items-center justify-center mb-6 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Commercial Storefront &amp; Office</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+                                Keep your business welcoming with scheduled weekly, bi-weekly, or monthly glass cleaning for retail shops, medical offices, and restaurants.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gold-200/80 flex items-center justify-between">
+                            <span class="text-xs font-bold text-neutral-900 bg-gold-200 px-2.5 py-1 rounded-lg">Flexible Routes</span>
+                            <a href="#estimator" data-prop="commercial" class="quick-fill-btn text-sm font-bold text-crimson-600 hover:text-crimson-700 inline-flex items-center gap-1">
+                                Price It <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Screen & Track Detailing -->
+                    <div class="bg-amber-50/40 rounded-3xl p-7 border border-gold-200 hover:bg-white hover:shadow-xl hover:border-crimson-400 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-300 text-crimson-700 group-hover:bg-crimson-600 group-hover:text-gold-300 flex items-center justify-center mb-6 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm4 0v12m4-12v12m4-12v12M4 10h16M4 14h16"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Screen &amp; Track Detailing</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+                                Deep washing of mesh window screens to remove Alabama pollen and dust, plus thorough brushing and wiping of window tracks and frames.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gold-200/80 flex items-center justify-between">
+                            <span class="text-xs font-bold text-crimson-800 bg-crimson-100 px-2.5 py-1 rounded-lg">Pollen Defense</span>
+                            <a href="#estimator" data-addon="screens_tracks" class="quick-fill-btn text-sm font-bold text-crimson-600 hover:text-crimson-700 inline-flex items-center gap-1">
+                                Add-On <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Hard Water Stain Removal & Gutter/Solar Panel Rinsing -->
+                    <div class="bg-amber-50/40 rounded-3xl p-7 border border-gold-200 hover:bg-white hover:shadow-xl hover:border-crimson-400 transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-300 text-crimson-700 group-hover:bg-crimson-600 group-hover:text-gold-300 flex items-center justify-center mb-6 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Hard Water &amp; Gutter Care</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+                                Safe mineral deposit restoration for sprinkler-stained glass, plus gentle skylight rinsing and exterior gutter brightening.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gold-200/80 flex items-center justify-between">
+                            <span class="text-xs font-bold text-crimson-800 bg-crimson-100 px-2.5 py-1 rounded-lg">Specialty Care</span>
+                            <a href="#estimator" data-addon="hardwater" class="quick-fill-btn text-sm font-bold text-crimson-600 hover:text-crimson-700 inline-flex items-center gap-1">
+                                Add-On <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             WHY CHOOSE LA MONARCA SECTION
+             3 Trust Pillars: Fully Insured & Bonded, Eco-Friendly Solutions, 100% Streak-Free Guarantee
+        ====================================================================== -->
+        <section id="why-us" class="py-20 bg-gradient-to-b from-gold-50/70 to-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Centered Intro Header -->
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-200 border border-gold-300 text-neutral-950 text-xs font-bold uppercase tracking-wider">
+                        Why Choose La Monarca
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 tracking-tight leading-tight">
+                        Precision Care Inspired by Nature’s Finest Detail.
+                    </h2>
+                    <p class="text-base text-neutral-700 leading-relaxed">
+                        Like the monarch butterfly known for grace, resilience, and unmistakable clarity of color, <strong>La Monarca Window Cleaning</strong> transforms dull, pollen-covered glass into bright, unobstructed views across Dothan and the Wiregrass.
+                    </p>
+                </div>
+
+                <!-- 3-Column Trust Pillar Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <!-- Trust Pillar 1: Fully Insured & Bonded -->
+                    <div class="bg-white p-8 rounded-3xl border border-gold-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-200 text-crimson-700 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Fully Insured &amp; Bonded</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                Complete peace of mind for residential and commercial properties. Uniformed technicians arrive on schedule, wear protective indoor shoe covers, and treat your home with respect.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-neutral-900 bg-gold-100 px-3 py-1 rounded-lg">Residential &amp; Commercial</span>
+                        </div>
+                    </div>
+
+                    <!-- Trust Pillar 2: Eco-Friendly Solutions -->
+                    <div class="bg-white p-8 rounded-3xl border border-gold-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-crimson-100 text-crimson-700 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Eco-Friendly Solutions</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                Biodegradable, ammonia-free, and phosphate-free cleaning formulas that cut through tough Alabama pollen and grime while remaining 100% safe for kids, pets, flowerbeds, and pollinators.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-crimson-800 bg-crimson-50 px-3 py-1 rounded-lg">Pet &amp; Garden Safe</span>
+                        </div>
+                    </div>
+
+                    <!-- Trust Pillar 3: 100% Streak-Free Guarantee -->
+                    <div class="bg-white p-8 rounded-3xl border border-gold-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-crimson-600 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">100% Streak-Free Guarantee</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                We walk through your property with you upon completion to inspect every pane. If you spot a single streak within 48 hours, we return and touch it up free of charge.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-neutral-900 bg-gold-200 px-3 py-1 rounded-lg">48-Hour Rain &amp; Shine Promise</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             WHY CHOOSE LA MONARCA SECTION
+             3 Trust Pillars: Military Veteran Wife Owned & Free Field Day Inspection, Eco-Friendly Solutions, 100% Streak-Free Guarantee
+        ====================================================================== -->
+        <section id="why-us" class="py-20 bg-gradient-to-b from-gold-50/70 to-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Centered Intro Header -->
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-200 border border-gold-300 text-neutral-950 text-xs font-bold uppercase tracking-wider">
+                        Why Choose La Monarca
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 tracking-tight leading-tight">
+                        Military-Grade Precision &amp; Neighborly Pride.
+                    </h2>
+                    <p class="text-base text-neutral-700 leading-relaxed">
+                        Proudly owned by a <strong>Military Veteran Wife</strong>, <strong>La Monarca Window Cleaning</strong> brings discipline, attention to detail, and genuine care to homes and businesses across Dothan and the Wiregrass.
+                    </p>
+                </div>
+
+                <!-- 3-Column Trust Pillar Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <!-- Trust Pillar 1: Military Veteran Wife Owned & Free Field Day Inspection -->
+                    <div class="bg-white p-8 rounded-3xl border-2 border-crimson-500/80 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-300 text-crimson-700 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Military Veteran Wife Owned — Free Field Day Inspection</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                Owned by a Military Veteran Wife who personally performs a detailed <strong>Field Day Inspection at zero cost</strong> before wrapping up every job—checking every pane, corner, frame, and sill to strict military standards.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-crimson-800 bg-gold-200 px-3 py-1 rounded-lg">Included Free on Every Job</span>
+                        </div>
+                    </div>
+
+                    <!-- Trust Pillar 2: Eco-Friendly Solutions -->
+                    <div class="bg-white p-8 rounded-3xl border border-gold-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-crimson-100 text-crimson-700 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">Eco-Friendly Solutions</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                Biodegradable, pet- and plant-safe window cleaning solutions safe for families and landscaping while cutting effortlessly through tough Alabama pollen and dust.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-crimson-800 bg-crimson-50 px-3 py-1 rounded-lg">Pet &amp; Garden Safe</span>
+                        </div>
+                    </div>
+
+                    <!-- Trust Pillar 3: 100% Streak-Free Guarantee -->
+                    <div class="bg-white p-8 rounded-3xl border border-gold-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-crimson-600 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-neutral-950 mb-2.5">100% Streak-Free Guarantee</h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                Paired with our owner's complimentary Field Day inspection, if any spot isn't spotless, we make it right immediately or return within 48 hours free of charge.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-100">
+                            <span class="text-xs font-bold text-neutral-900 bg-gold-200 px-3 py-1 rounded-lg">48-Hour Rain &amp; Shine Promise</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             INTERACTIVE QUICK QUOTE ESTIMATOR & CONTACT REQUEST FORM
+             Real-time estimate calculation + validated submission with feedback
+        ====================================================================== -->
+        <section id="estimator" class="py-20 bg-amber-50/40 border-t border-gold-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-crimson-600">Instant Pricing &amp; Booking</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 tracking-tight">
+                        Quick Quote Estimator
+                    </h2>
+                    <p class="text-base sm:text-lg text-neutral-600">
+                        Customize your property details below to see an instant estimated price range, then send your request to lock in your exact quote.
+                    </p>
+                </div>
+
+                <!-- Interactive Two-Column Estimator + Form -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- LEFT COLUMN: Estimator Controls -->
+                    <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-gold-200 shadow-sm space-y-8">
+                        
+                        <!-- Step 1: Property Type -->
+                        <div>
+                            <label class="block text-sm font-bold text-neutral-950 uppercase tracking-wider mb-3">
+                                1. Select Property Type
+                            </label>
+                            <div class="grid grid-cols-2 gap-3" id="property-type-group">
+                                <button type="button" data-value="residential" class="prop-btn active p-4 rounded-2xl border-2 border-crimson-600 bg-gold-50 text-left transition-all focus:outline-none">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-bold text-neutral-950 text-base">Residential Home</span>
+                                        <span class="w-4 h-4 rounded-full border-4 border-crimson-600 bg-white"></span>
+                                    </div>
+                                    <p class="text-xs text-neutral-600 mt-1">Houses, townhomes &amp; sunrooms</p>
+                                </button>
+                                <button type="button" data-value="commercial" class="prop-btn p-4 rounded-2xl border-2 border-neutral-200 bg-white hover:border-gold-400 text-left transition-all focus:outline-none">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-bold text-neutral-950 text-base">Commercial Space</span>
+                                        <span class="w-4 h-4 rounded-full border-2 border-neutral-300 bg-white"></span>
+                                    </div>
+                                    <p class="text-xs text-neutral-600 mt-1">Storefronts, offices &amp; clinics</p>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Service Scope / Package -->
+                        <div>
+                            <label class="block text-sm font-bold text-neutral-950 uppercase tracking-wider mb-3">
+                                2. Choose Cleaning Package
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="package-group">
+                                <button type="button" data-value="exterior" class="pkg-btn p-4 rounded-2xl border-2 border-neutral-200 bg-white hover:border-gold-400 text-left transition-all focus:outline-none">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-bold text-neutral-950 text-sm">Exterior Glass Only</span>
+                                        <span class="text-xs font-bold text-neutral-900 bg-gold-200 px-2 py-0.5 rounded-md">Standard</span>
+                                    </div>
+                                    <p class="text-xs text-neutral-600 mt-1">Thorough exterior pane wash &amp; frame rinse</p>
+                                </button>
+                                <button type="button" data-value="both" class="pkg-btn active p-4 rounded-2xl border-2 border-crimson-600 bg-gold-50 text-left transition-all focus:outline-none">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-bold text-neutral-950 text-sm">Interior &amp; Exterior</span>
+                                        <span class="text-xs font-bold text-white bg-crimson-600 px-2 py-0.5 rounded-md">Most Popular</span>
+                                    </div>
+                                    <p class="text-xs text-neutral-600 mt-1">Complete inside &amp; outside shine + sill wipe</p>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Window Count Slider & Building Stories -->
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 pt-1">
+                            <div class="sm:col-span-7 space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <label for="window-slider" class="text-sm font-bold text-neutral-950 uppercase tracking-wider">
+                                        3. Approx. Window Count
+                                    </label>
+                                    <span id="window-count-display" class="text-base font-extrabold text-neutral-950 bg-gold-300 px-3 py-1 rounded-xl">
+                                        18 Windows
+                                    </span>
+                                </div>
+                                <input 
+                                    id="window-slider" 
+                                    type="range" 
+                                    min="5" 
+                                    max="60" 
+                                    step="1" 
+                                    value="18" 
+                                    class="w-full h-2.5 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-crimson-600"
+                                >
+                                <div class="flex justify-between text-xs text-neutral-500 font-medium">
+                                    <span>5 (Small)</span>
+                                    <span>25 (Average)</span>
+                                    <span>60+ (Large)</span>
+                                </div>
+                            </div>
+
+                            <div class="sm:col-span-5 space-y-3">
+                                <label class="block text-sm font-bold text-neutral-950 uppercase tracking-wider">
+                                    Building Stories
+                                </label>
+                                <div class="grid grid-cols-3 gap-2" id="stories-group">
+                                    <button type="button" data-value="1" class="story-btn active py-2.5 px-2 rounded-xl border-2 border-crimson-600 bg-gold-50 font-bold text-sm text-neutral-950 transition-all">1 Story</button>
+                                    <button type="button" data-value="2" class="story-btn py-2.5 px-2 rounded-xl border-2 border-neutral-200 bg-white font-bold text-sm text-neutral-700 hover:border-gold-400 transition-all">2 Story</button>
+                                    <button type="button" data-value="3" class="story-btn py-2.5 px-2 rounded-xl border-2 border-neutral-200 bg-white font-bold text-sm text-neutral-700 hover:border-gold-400 transition-all">3 Story</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Optional Add-Ons -->
+                        <div>
+                            <label class="block text-sm font-bold text-neutral-950 uppercase tracking-wider mb-3">
+                                4. Optional Detailing Add-Ons
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="addon-card cursor-pointer flex items-start gap-3 p-3.5 rounded-2xl border-2 border-neutral-200 hover:border-gold-400 transition-all select-none">
+                                    <input type="checkbox" id="addon-screens" value="screens" class="mt-1 w-4 h-4 rounded text-crimson-600 focus:ring-crimson-600 accent-crimson-600">
+                                    <div>
+                                        <span class="block text-sm font-bold text-neutral-950">Screen Washing</span>
+                                        <span class="block text-xs text-neutral-600">+$2 / screen</span>
+                                    </div>
+                                </label>
+
+                                <label class="addon-card cursor-pointer flex items-start gap-3 p-3.5 rounded-2xl border-2 border-neutral-200 hover:border-gold-400 transition-all select-none">
+                                    <input type="checkbox" id="addon-tracks" value="tracks" class="mt-1 w-4 h-4 rounded text-crimson-600 focus:ring-crimson-600 accent-crimson-600">
+                                    <div>
+                                        <span class="block text-sm font-bold text-neutral-950">Deep Track Detail</span>
+                                        <span class="block text-xs text-neutral-600">+$2.50 / window</span>
+                                    </div>
+                                </label>
+
+                                <label class="addon-card cursor-pointer flex items-start gap-3 p-3.5 rounded-2xl border-2 border-neutral-200 hover:border-gold-400 transition-all select-none">
+                                    <input type="checkbox" id="addon-hardwater" value="hardwater" class="mt-1 w-4 h-4 rounded text-crimson-600 focus:ring-crimson-600 accent-crimson-600">
+                                    <div>
+                                        <span class="block text-sm font-bold text-neutral-950">Hard Water / Solar</span>
+                                        <span class="block text-xs text-neutral-600">+$45 flat est.</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT COLUMN: Live Price Summary + Contact Request Form -->
+                    <div class="lg:col-span-5 bg-white rounded-3xl border-2 border-crimson-600 shadow-lg overflow-hidden">
+                        
+                        <!-- Live Estimate Banner -->
+                        <div class="bg-gradient-to-r from-crimson-700 to-crimson-900 text-white p-6 sm:p-7">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Estimated Price Range</span>
+                                <span class="text-xs font-bold bg-gold-400 text-neutral-950 px-2.5 py-1 rounded-full">Free Field Day Inspection</span>
+                            </div>
+                            <div class="mt-2 flex items-baseline gap-2">
+                                <span id="estimate-range" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">$155 – $185</span>
+                            </div>
+                            <p id="estimate-summary-text" class="text-xs text-gold-100 mt-2 leading-relaxed">
+                                Residential • Interior &amp; Exterior • 18 Windows • 1 Story
+                            </p>
+                            <p class="text-[11px] text-gold-300 font-semibold mt-1.5">
+                                ✓ Includes complimentary owner-performed Field Day Inspection ($0 cost)
+                            </p>
+                        </div>
+
+                        <!-- Quote Submission Form -->
+                        <form id="quote-form" class="p-6 sm:p-7 space-y-4" novalidate>
+                            <h3 class="text-lg font-bold text-neutral-950">Lock In Your Exact Quote</h3>
+                            
+                            <!-- Validation Alert Box (replaces alert()) -->
+                            <div id="form-error-box" class="hidden p-3.5 rounded-xl bg-crimson-50 border border-crimson-300 text-crimson-800 text-xs font-semibold"></div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-bold text-neutral-800 mb-1">Full Name *</label>
+                                    <input type="text" id="client-name" required placeholder="e.g. Sarah Jenkins" class="w-full px-3.5 py-2.5 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-bold text-neutral-800 mb-1">Phone Number *</label>
+                                    <input type="tel" id="client-phone" required placeholder="(334) 350-2987" class="w-full px-3.5 py-2.5 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <div>
+                                    <label for="client-email" class="block text-xs font-bold text-neutral-800 mb-1">Email Address *</label>
+                                    <input type="email" id="client-email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                                </div>
+                                <div>
+                                    <label for="client-city" class="block text-xs font-bold text-neutral-800 mb-1">City / Community</label>
+                                    <select id="client-city" class="w-full px-3.5 py-2.5 rounded-xl border border-neutral-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600">
+                                        <option value="Dothan, AL">Dothan, AL</option>
+                                        <option value="Enterprise, AL">Enterprise, AL</option>
+                                        <option value="Ozark, AL">Ozark, AL</option>
+                                        <option value="Headland, AL">Headland, AL</option>
+                                        <option value="Midland City / Ashford">Midland City / Ashford</option>
+                                        <option value="Other Wiregrass Area">Other Wiregrass Area</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-notes" class="block text-xs font-bold text-neutral-800 mb-1">Additional Notes (Optional)</label>
+                                <textarea id="client-notes" rows="2" placeholder="Sunroom panes, skylights, gutter rinsing, or preferred days..." class="w-full px-3.5 py-2.5 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-crimson-600"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-base shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2">
+                                Request My Free Quote
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </button>
+                            <p class="text-[11px] text-center text-neutral-500">
+                                Fast response within 2 business hours. Zero spam, guaranteed.
+                            </p>
+                        </form>
+
+                        <!-- Confirmation Feedback State (Hidden until submit) -->
+                        <div id="quote-confirmation" class="hidden p-7 text-center space-y-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gold-300 text-crimson-700 flex items-center justify-center mx-auto">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-neutral-950">Quote Request Received!</h3>
+                            <p id="confirmation-details" class="text-sm text-neutral-700 leading-relaxed"></p>
+                            <div class="p-3.5 rounded-2xl bg-gold-100 border border-gold-300 text-xs text-neutral-950 font-medium">
+                                Need immediate scheduling? Call us directly at <a href="tel:+13343502987" class="font-bold text-crimson-700 underline">(334) 350-2987</a>.
+                            </div>
+                            <button type="button" id="reset-quote-btn" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl border border-neutral-300 text-xs font-bold text-neutral-800 hover:bg-neutral-100 transition-colors">
+                                Calculate Another Estimate
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         SERVICE AREA & FOOTER
+         Covering Dothan, Enterprise, Ozark, Headland, and Wiregrass communities
+    ====================================================================== -->
+    <footer id="service-area" class="bg-neutral-950 text-neutral-300 pt-16 pb-12 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Top Service Area Banner -->
+            <div class="bg-gradient-to-r from-crimson-900 to-neutral-900 rounded-3xl p-7 sm:p-9 border border-crimson-700/50 mb-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        Proudly Serving Southeast Alabama
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white">
+                        Our Wiregrass Service Area
+                    </h3>
+                    <p class="text-sm text-neutral-200 leading-relaxed">
+                        Based right here in <strong>Dothan, AL</strong>, our window cleaning crew travels daily throughout <strong>Enterprise, Ozark, Headland, Midland City, Geneva,</strong> and surrounding Wiregrass communities.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Dothan</span>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Enterprise</span>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Ozark</span>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Headland</span>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Midland City</span>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gold-400/15 text-gold-300 text-xs font-semibold border border-gold-400/30">Geneva</span>
+                </div>
+            </div>
+
+            <!-- 4-Column Footer Details -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-neutral-800">
+                
+                <!-- Col 1: Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-crimson-600 text-white flex items-center justify-center">
+                            <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none">
+                                <path d="M15.2 14.5C12.5 8.5 5.5 5.5 3.5 8.2C1.8 10.5 4.2 15.8 10.5 16.5C12.5 16.7 14.2 15.8 15.2 14.5Z" fill="#FACC15" stroke="#171717" stroke-width="1.2"/>
+                                <path d="M16.8 14.5C19.5 8.5 26.5 5.5 28.5 8.2C30.2 10.5 27.8 15.8 21.5 16.5C19.5 16.7 17.8 15.8 16.8 14.5Z" fill="#FACC15" stroke="#171717" stroke-width="1.2"/>
+                                <path d="M14.8 16.8C11.2 16.8 6.5 19.2 7.5 22.5C8.3 25.1 12.6 24.5 14.8 20.5C15.2 19.5 15.2 18.0 14.8 16.8Z" fill="#EF4444" stroke="white" stroke-width="1.2"/>
+                                <path d="M17.2 16.8C20.8 16.8 25.5 19.2 24.5 22.5C23.7 25.1 19.4 24.5 17.2 20.5C16.8 19.5 16.8 18.0 17.2 16.8Z" fill="#EF4444" stroke="white" stroke-width="1.2"/>
+                            </svg>
+                        </div>
+                        <span class="text-lg font-extrabold text-white tracking-tight">LA MONARCA</span>
+                    </div>
+                    <p class="text-sm text-neutral-400 leading-relaxed">
+                        Proudly owned by a Military Veteran Wife. Every residential &amp; commercial job includes her personal Field Day inspection at zero cost and a 100% streak-free guarantee.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Window Cleaning Services</a></li>
+                        <li><a href="#why-us" class="hover:text-gold-400 transition-colors">Why Choose La Monarca</a></li>
+                        <li><a href="#estimator" class="hover:text-gold-400 transition-colors">Instant Quote Estimator</a></li>
+                        <li><a href="#service-area" class="hover:text-gold-400 transition-colors">Wiregrass Service Area</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Business Hours -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Business Hours</h4>
+                    <ul class="space-y-2 text-sm text-neutral-400">
+                        <li class="flex justify-between"><span>Monday – Friday:</span> <span class="text-neutral-200 font-medium">7:30 AM – 6:00 PM</span></li>
+                        <li class="flex justify-between"><span>Saturday:</span> <span class="text-neutral-200 font-medium">8:00 AM – 3:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday:</span> <span class="text-neutral-500">Closed</span></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Info -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <a href="tel:+13343502987" class="text-white font-semibold hover:text-gold-400 transition-colors">(334) 350-2987</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-crimson-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <a href="mailto:hello@lamonarcawindows.com" class="hover:text-gold-300 transition-colors">hello@lamonarcawindows.com</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-crimson-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span>Dothan, AL 36301 • Serving the Wiregrass</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+                <p>&copy; <span id="current-year"></span> La Monarca Window Cleaning. All rights reserved.</p>
+                <p>Dothan • Enterprise • Ozark • Headland • Midland City • Geneva, AL</p>
+            </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+                <p>&copy; <span id="current-year"></span> La Monarca Window Cleaning LLC. All rights reserved.</p>
+                <p>Dothan • Enterprise • Ozark • Headland • Wiregrass, AL</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         JAVASCRIPT: Mobile Menu, Real-Time Quote Estimator & Form Validation
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set dynamic footer year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // -----------------------------------------------------------------
+            // 1. Mobile Navigation Toggle
+            // -----------------------------------------------------------------
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden', !isHidden);
+                iconOpen.classList.toggle('hidden', isHidden);
+                iconClose.classList.toggle('hidden', !isHidden);
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+
+            // -----------------------------------------------------------------
+            // 2. Interactive Quick Quote Estimator Logic
+            // -----------------------------------------------------------------
+            const state = {
+                propertyType: 'residential', // 'residential' | 'commercial'
+                packageType: 'both',         // 'exterior' | 'both'
+                windowCount: 18,
+                stories: 1,                  // 1 | 2 | 3
+                addons: {
+                    screens: false,
+                    tracks: false,
+                    hardwater: false
+                }
+            };
+
+            const propBtns = document.querySelectorAll('.prop-btn');
+            const pkgBtns = document.querySelectorAll('.pkg-btn');
+            const storyBtns = document.querySelectorAll('.story-btn');
+            const windowSlider = document.getElementById('window-slider');
+            const windowCountDisplay = document.getElementById('window-count-display');
+
+            const addonScreens = document.getElementById('addon-screens');
+            const addonTracks = document.getElementById('addon-tracks');
+            const addonHardwater = document.getElementById('addon-hardwater');
+
+            const estimateRangeEl = document.getElementById('estimate-range');
+            const estimateSummaryEl = document.getElementById('estimate-summary-text');
+
+            function calculateEstimate() {
+                // Base rate per window
+                let perWindowRate = state.packageType === 'both' ? 8.5 : 5.5;
+
+                // Commercial storefronts often have larger panes, slightly adjusted rate
+                if (state.propertyType === 'commercial') {
+                    perWindowRate = state.packageType === 'both' ? 7.5 : 4.75;
+                }
+
+                // Story height multiplier (ladder / water-fed pole reach)
+                const storyMultiplier = state.stories === 1 ? 1.0 : (state.stories === 2 ? 1.18 : 1.35);
+
+                let subtotal = state.windowCount * perWindowRate * storyMultiplier;
+
+                // Minimum service call floor
+                const minCall = state.propertyType === 'commercial' ? 75 : 95;
+                subtotal = Math.max(subtotal, minCall);
+
+                // Add-ons calculation
+                const activeAddons = [];
+                if (state.addons.screens) {
+                    subtotal += state.windowCount * 2;
+                    activeAddons.push('Screens');
+                }
+                if (state.addons.tracks) {
+                    subtotal += state.windowCount * 2.5;
+                    activeAddons.push('Tracks');
+                }
+                if (state.addons.hardwater) {
+                    subtotal += 45;
+                    activeAddons.push('Hard Water/Solar');
+                }
+
+                // Create realistic +/- 10% range rounded to nearest $5
+                const lowEst = Math.round((subtotal * 0.92) / 5) * 5;
+                const highEst = Math.round((subtotal * 1.10) / 5) * 5;
+
+                estimateRangeEl.textContent = `$${lowEst} – $${highEst}`;
+
+                // Update readable summary line
+                const propLabel = state.propertyType === 'residential' ? 'Residential' : 'Commercial';
+                const pkgLabel = state.packageType === 'both' ? 'Interior & Exterior' : 'Exterior Only';
+                const storyLabel = `${state.stories} ${state.stories === 1 ? 'Story' : 'Stories'}`;
+                const addonText = activeAddons.length > 0 ? ` • +${activeAddons.join(', ')}` : '';
+
+                estimateSummaryEl.textContent = `${propLabel} • ${pkgLabel} • ${state.windowCount} Windows • ${storyLabel}${addonText}`;
+            }
+
+            // Helper to update radio-style button groups
+            function setActiveButton(buttons, activeVal, activeClasses, inactiveClasses) {
+                buttons.forEach(btn => {
+                    const isMatch = btn.dataset.value === String(activeVal);
+                    if (isMatch) {
+                        btn.classList.remove(...inactiveClasses);
+                        btn.classList.add(...activeClasses);
+                    } else {
+                        btn.classList.remove(...activeClasses);
+                        btn.classList.add(...inactiveClasses);
+                    }
+                });
+            }
+
+            // Property Type listeners
+            propBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.propertyType = btn.dataset.value;
+                    propBtns.forEach(b => {
+                        const dot = b.querySelector('span:last-child');
+                        if (b === btn) {
+                            b.classList.add('border-crimson-600', 'bg-gold-50');
+                            b.classList.remove('border-neutral-200', 'bg-white');
+                            dot.classList.add('border-4', 'border-crimson-600');
+                            dot.classList.remove('border-2', 'border-neutral-300');
+                        } else {
+                            b.classList.remove('border-crimson-600', 'bg-gold-50');
+                            b.classList.add('border-neutral-200', 'bg-white');
+                            dot.classList.remove('border-4', 'border-crimson-600');
+                            dot.classList.add('border-2', 'border-neutral-300');
+                        }
+                    });
+                    calculateEstimate();
+                });
+            });
+
+            // Package Type listeners
+            pkgBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.packageType = btn.dataset.value;
+                    setActiveButton(
+                        pkgBtns,
+                        state.packageType,
+                        ['border-crimson-600', 'bg-gold-50'],
+                        ['border-neutral-200', 'bg-white']
+                    );
+                    calculateEstimate();
+                });
+            });
+
+            // Stories listeners
+            storyBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.stories = parseInt(btn.dataset.value, 10);
+                    setActiveButton(
+                        storyBtns,
+                        state.stories,
+                        ['border-crimson-600', 'bg-gold-50', 'text-neutral-950'],
+                        ['border-neutral-200', 'bg-white', 'text-neutral-700']
+                    );
+                    calculateEstimate();
+                });
+            });
+
+            // Window slider listener
+            windowSlider.addEventListener('input', (e) => {
+                state.windowCount = parseInt(e.target.value, 10);
+                windowCountDisplay.textContent = `${state.windowCount}${state.windowCount === 60 ? '+' : ''} Windows`;
+                calculateEstimate();
+            });
+
+            // Add-on checkbox listeners
+            function syncAddonCardStyle(checkbox) {
+                const card = checkbox.closest('.addon-card');
+                if (checkbox.checked) {
+                    card.classList.add('border-crimson-600', 'bg-gold-50');
+                    card.classList.remove('border-neutral-200');
+                } else {
+                    card.classList.remove('border-crimson-600', 'bg-gold-50');
+                    card.classList.add('border-neutral-200');
+                }
+            }
+
+            [addonScreens, addonTracks, addonHardwater].forEach(cb => {
+                cb.addEventListener('change', () => {
+                    state.addons[cb.value] = cb.checked;
+                    syncAddonCardStyle(cb);
+                    calculateEstimate();
+                });
+            });
+
+            // Service card "Price It / Add-On" quick links
+            document.querySelectorAll('.quick-fill-btn').forEach(link => {
+                link.addEventListener('click', () => {
+                    const targetProp = link.dataset.prop;
+                    const targetAddon = link.dataset.addon;
+
+                    if (targetProp) {
+                        const matchBtn = document.querySelector(`.prop-btn[data-value="${targetProp}"]`);
+                        if (matchBtn) matchBtn.click();
+                    }
+                    if (targetAddon === 'screens_tracks') {
+                        addonScreens.checked = true;
+                        addonTracks.checked = true;
+                        state.addons.screens = true;
+                        state.addons.tracks = true;
+                        syncAddonCardStyle(addonScreens);
+                        syncAddonCardStyle(addonTracks);
+                        calculateEstimate();
+                    } else if (targetAddon === 'hardwater') {
+                        addonHardwater.checked = true;
+                        state.addons.hardwater = true;
+                        syncAddonCardStyle(addonHardwater);
+                        calculateEstimate();
+                    }
+                });
+            });
+
+            // Run initial estimate calculation
+            calculateEstimate();
+
+            // -----------------------------------------------------------------
+            // 3. Quote Form Submission & Confirmation Feedback
+            // -----------------------------------------------------------------
+            const quoteForm = document.getElementById('quote-form');
+            const errorBox = document.getElementById('form-error-box');
+            const confirmationBox = document.getElementById('quote-confirmation');
+            const confirmationDetails = document.getElementById('confirmation-details');
+            const resetQuoteBtn = document.getElementById('reset-quote-btn');
+
+            quoteForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                errorBox.classList.add('hidden');
+
+                const name = document.getElementById('client-name').value.trim();
+                const phone = document.getElementById('client-phone').value.trim();
+                const email = document.getElementById('client-email').value.trim();
+                const city = document.getElementById('client-city').value;
+
+                if (!name || !phone || !email) {
+                    errorBox.textContent = 'Please enter your name, phone number, and email address so we can send your quote.';
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                const currentRange = estimateRangeEl.textContent;
+                const currentSummary = estimateSummaryEl.textContent;
+
+                confirmationDetails.innerHTML = `
+                    Thank you, <strong>${name}</strong>! We have received your request for <strong>${city}</strong> with an estimated range of <strong>${currentRange}</strong> (${currentSummary}). Our Dothan team will contact you shortly at <strong>${phone}</strong> or <strong>${email}</strong> to confirm your appointment.
+                `;
+
+                quoteForm.classList.add('hidden');
+                confirmationBox.classList.remove('hidden');
+            });
+
+            resetQuoteBtn.addEventListener('click', () => {
+                quoteForm.reset();
+                confirmationBox.classList.add('hidden');
+                quoteForm.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
